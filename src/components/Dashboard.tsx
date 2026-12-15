@@ -158,9 +158,9 @@ export function Dashboard({ user, photoUrl, onLogActivity, onOpenLola }: Props) 
         Отметить занятие
       </button>
 
-      {/* Связь с Лолой */}
+      {/* Связь с репетитором */}
       <button onClick={onOpenLola} className="btn-ghost h-12 w-full text-sm">
-        Есть вопрос? Напиши Лоле 💬
+        Есть вопрос? Напиши репетитору 💬
       </button>
     </div>
   );

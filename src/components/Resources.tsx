@@ -104,14 +104,14 @@ export function Resources({ resources, onOpenResource, onOpenLola }: Props) {
 
         {list.length === 0 && (
           <div className="card text-center">
-            <p className="font-body text-sm text-ink/70">Пока пусто — Лола скоро добавит материалы ☕</p>
+            <p className="font-body text-sm text-ink/70">Пока пусто — репетитор скоро добавит материалы ☕</p>
           </div>
         )}
       </div>
 
       <button onClick={onOpenLola} className="btn-ghost h-12 w-full text-sm">
         <IconChat className="h-5 w-5" />
-        Не нашёл материал? Спроси Лолу
+        Не нашёл материал? Спроси репетитора
       </button>
     </div>
   );

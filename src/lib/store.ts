@@ -181,28 +181,28 @@ export function evaluateAchievements(db: DB): Achievement[] {
   const count = (t: ActivityType) => activities.filter((a) => a.type === t).length;
 
   if (count('hw') >= 1) {
-    push('first_hw', 'Premières pas', 'Браво за первое домашнее задание! Париж уже ближе. — Лола 🥐', 'eiffel');
+    push('first_hw', 'Premières pas', 'Браво за первое домашнее задание! Париж уже ближе. — Ваш репетитор 🥐', 'eiffel');
   }
   if (count('lesson') >= 1) {
-    push('first_lesson', 'Premier cours', 'Первый урок позади — это уже победа! — Лола ☕', 'montmartre');
+    push('first_lesson', 'Premier cours', 'Первый урок позади — это уже победа! — Ваш репетитор ☕', 'montmartre');
   }
   if (user.streakDays >= 7) {
-    push('streak_7', 'Parisien', 'Серия 7 дней! Ты настоящий парижанин. Горжусь тобой. — Лола 🔥', 'eiffel');
+    push('streak_7', 'Parisien', 'Серия 7 дней! Ты настоящий парижанин. Горжусь тобой. — Ваш репетитор 🔥', 'eiffel');
   }
   if (user.podcastCount >= 5) {
-    push('podcasts_5', 'Mélomane', '5 подкастов прослушано — ухо отточено! — Лола 🎧', 'seine');
+    push('podcasts_5', 'Mélomane', '5 подкастов прослушано — ухо отточено! — Ваш репетитор 🎧', 'seine');
   }
   if (count('pronunciation') >= 1) {
-    push('pronunciation_1', 'Chef du prononc', 'Произношение — шикарно! Bravo! — Лола ✨', 'montmartre');
+    push('pronunciation_1', 'Chef du prononc', 'Произношение — шикарно! Bravo! — Ваш репетитор ✨', 'montmartre');
   }
   if (user.croissantsTotal >= 500) {
-    push('croissants_500', 'Gourmand', '500 круассанов — сладкий прогресс! — Лола 🥐', 'seine');
+    push('croissants_500', 'Gourmand', '500 круассанов — сладкий прогресс! — Ваш репетитор 🥐', 'seine');
   }
   if (user.weekCount >= 7) {
-    push('perfect_week', 'Semaine parfaite', '7 занятий за неделю. Идеальная неделя! — Лола 💛', 'eiffel');
+    push('perfect_week', 'Semaine parfaite', '7 занятий за неделю. Идеальная неделя! — Ваш репетитор 💛', 'eiffel');
   }
   if (user.noteCount >= 1) {
-    push('first_note', 'Petit auteur', 'Первая заметка — отмечать важное уже в привычку. — Лола 📝', 'seine');
+    push('first_note', 'Petit auteur', 'Первая заметка — отмечать важное уже в привычку. — Ваш репетитор 📝', 'seine');
   }
 
   return found;
@@ -240,7 +240,7 @@ export function adjustCroissants(db: DB, targetTgId: string, delta: number): DB 
               userId: targetTgId,
               type: 'hw' as ActivityType,
               points: delta,
-              note: delta > 0 ? 'Корректировка от Лолы' : 'Списание от Лолы',
+              note: delta > 0 ? 'Корректировка от репетитора' : 'Списание от репетитора',
               createdAt: new Date().toISOString(),
             },
             ...db.activities,
@@ -293,7 +293,7 @@ export function registerUser(db: DB, name: string, level: CEFRLevel): DB {
   const next: DB = { ...db, user };
   saveDB(next);
 
-  // Попадает в список учеников у Лолы (общая база + локальный кэш)
+  // Попадает в список учеников у репетитора (общая база + локальный кэш)
   const list = loadStudents();
   if (!list.some((s) => s.tgId === user.tgId)) {
     saveStudents([...list, { tgId: user.tgId, name: clean, croissants: 0, streak: 0, lastActive: null }]);

@@ -19,7 +19,7 @@ interface Props {
   onClose: () => void;
 }
 
-/** Админ-панель Лолы (ТЗ, модуль 6). */
+/** Админ-панель репетитора (ТЗ, модуль 6). */
 export function Admin({ db, setDb, onClose }: Props) {
   const [students, setStudents] = useState<Student[]>(loadStudents);
   const [tgId, setTgId] = useState('');
@@ -99,7 +99,7 @@ export function Admin({ db, setDb, onClose }: Props) {
         url: resUrl.trim(),
         type: resType,
         levelTag: resLevel,
-        description: resDesc.trim() || 'Материал от Лолы.',
+        description: resDesc.trim() || 'Материал от репетитора.',
       }),
     );
     setResTitle('');

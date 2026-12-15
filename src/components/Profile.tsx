@@ -13,7 +13,7 @@ interface Props {
   onOpenAdmin: () => void;
 }
 
-/** Профиль: статистика ученика и связь с Лолой. */
+/** Профиль: статистика ученика и связь с репетитором. */
 export function Profile({
   user,
   photoUrl,
@@ -26,7 +26,7 @@ export function Profile({
   // Фото из Telegram; если не загрузилось или его нет — показываем букву
   const [photoOk, setPhotoOk] = useState(true);
   const showPhoto = Boolean(photoUrl) && photoOk;
-  // Свой Telegram ID — чтобы Лола могла узнать его для админ-панели
+  // Свой Telegram ID — чтобы репетитор мог узнать его для админ-панели
   const myId = user.tgId;
   const stats = [
     { label: 'Занятий', value: activities.length },
@@ -78,7 +78,7 @@ export function Profile({
 
       <button onClick={onOpenLola} className="btn-primary h-14 w-full text-base">
         <IconChat className="h-5 w-5 stroke-white" />
-        Question pour Lola 💬
+        Question pour votre prof 💬
       </button>
       <p className="-mt-2 text-center font-body text-xs text-taupe">
         «Ваш французский — это про лёгкие шаги и комфорт.»
@@ -111,7 +111,7 @@ export function Profile({
       {isAdmin && (
         <button onClick={onOpenAdmin} className="btn-ghost h-12 w-full text-sm">
           <IconSettings className="h-5 w-5" />
-          Админ-панель для Лолы
+          Админ-панель для репетитора
         </button>
       )}
     </div>

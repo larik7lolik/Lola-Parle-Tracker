@@ -83,9 +83,9 @@ export function hapticSelect(): void {
   tg?.HapticFeedback?.selectionChanged();
 }
 
-/** Открывает канал/чат с Лолой в Telegram. */
+/** Открывает канал/чат с репетитором в Telegram. */
 export function openLolaChat(): void {
-  const target = 'prof1315'; // личный канал Лолы
+  const target = 'prof1315'; // личный канал репетитора
   const web = window.open(`https://t.me/${target}`, '_blank');
   if (!web) window.location.href = `https://t.me/${target}`;
 }

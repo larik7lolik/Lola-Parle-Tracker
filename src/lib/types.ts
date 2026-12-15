@@ -33,7 +33,7 @@ export interface Achievement {
   id: string;
   userId: string;
   title: string;
-  message: string; // персональное поздравление от Лолы
+  message: string; // персональное поздравление от репетитора
   art: 'eiffel' | 'montmartre' | 'seine';
   unlockedAt: string; // ISO
 }

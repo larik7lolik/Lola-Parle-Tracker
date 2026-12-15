@@ -132,7 +132,7 @@ export default function App() {
         setTimeout(() => {
           notify({
             title: `Новая открытка: ${result.unlocked[0].title}!`,
-            subtitle: 'Поздравление от Лолы ждёт во вкладке Succès',
+            subtitle: 'Поздравление от вашего репетитора ждёт во вкладке Succès',
             emoji: '🎉',
           });
         }, result.db.user.streakDays === 7 ? 6000 : 3000);
