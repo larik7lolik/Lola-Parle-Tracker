@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-cream text-ink font-body antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  button,
+  .font-num {
+    @apply font-display;
+  }
+
+  /* Плавные переходы везде (ТЗ: 0.3s ease-in-out) */
+  * {
+    transition-duration: 300ms;
+    transition-timing-function: ease-in-out;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-card bg-sand shadow-soft p-4;
+  }
+
+  .btn-primary {
+    @apply rounded-btn bg-coffee text-white font-display font-semibold
+      shadow-lift active:scale-[0.98] select-none
+      flex items-center justify-center gap-2;
+  }
+
+  .btn-ghost {
+    @apply rounded-btn bg-white/70 text-coffee font-display font-medium
+      border border-sand active:scale-[0.98] select-none
+      flex items-center justify-center gap-2;
+  }
+
+  .input-cozy {
+    @apply w-full rounded-btn border border-sand bg-white px-4 py-3
+      font-body text-ink placeholder:text-taupe/70
+      focus:outline-none focus:border-coffee/60 focus:ring-2 focus:ring-coffee/20;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full bg-white/80 px-3 py-1
+      font-display text-xs font-medium text-coffee;
+  }
+}
+
+/* Скрыть скроллбар, но оставить скролл — минимализм */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
