@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" role="img" aria-label="Фон: телефон с формой">
+  <rect width="360" height="240" rx="20" fill="#F5E9DD"/>
+  <!-- телефон -->
+  <rect x="120" y="34" width="120" height="180" rx="18" fill="#FFFFFF" stroke="#E6D1B5" stroke-width="3"/>
+  <rect x="160" y="44" width="40" height="6" rx="3" fill="#E6D1B5"/>
+  <!-- поля формы -->
+  <rect x="136" y="64" width="88" height="14" rx="7" fill="#E6D1B5"/>
+  <rect x="136" y="88" width="88" height="26" rx="8" fill="#F5E9DD" stroke="#E6D1B5" stroke-width="2"/>
+  <rect x="136" y="124" width="88" height="26" rx="8" fill="#F5E9DD" stroke="#E6D1B5" stroke-width="2"/>
+  <!-- пилюли-селекты -->
+  <rect x="136" y="160" width="40" height="14" rx="7" fill="#C7A98A"/>
+  <rect x="184" y="160" width="40" height="14" rx="7" fill="#E6D1B5"/>
+  <!-- большая кнопка -->
+  <rect x="136" y="184" width="88" height="20" rx="10" fill="#A67C58"/>
+  <!-- круассан -->
+  <path d="M52 176c14-16 34-16 46-4-10-2-16 2-20 8-6-6-16-8-26-4z" fill="#C7A98A"/>
+  <path d="M56 180c10-8 24-8 34-2-8 0-14 3-17 7-5-4-11-6-17-5z" fill="#A67C58"/>
+  <!-- чашка кофе -->
+  <path d="M276 158h44v22a16 16 0 0 1-16 16h-12a16 16 0 0 1-16-16z" fill="#A67C58"/>
+  <path d="M320 164h8a8 8 0 0 1 0 16h-8" fill="none" stroke="#A67C58" stroke-width="5"/>
+  <ellipse cx="298" cy="158" rx="22" ry="6" fill="#E6D1B5"/>
+  <ellipse cx="298" cy="158" rx="16" ry="4" fill="#4A3B32" opacity="0.7"/>
+  <!-- пар -->
+  <path d="M290 142c4-4-4-8 0-12M306 142c4-4-4-8 0-12" fill="none" stroke="#C7A98A" stroke-width="3" stroke-linecap="round"/>
+  <rect x="276" y="196" width="44" height="6" rx="3" fill="#C7A98A"/>
+</svg>

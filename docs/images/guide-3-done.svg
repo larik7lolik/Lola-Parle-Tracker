@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" role="img" aria-label="Открытка с Парижем у учеников">
+  <rect width="360" height="240" rx="20" fill="#F5E9DD"/>
+  <!-- конверт -->
+  <rect x="40" y="86" width="150" height="106" rx="12" fill="#FFFFFF" stroke="#E6D1B5" stroke-width="3"/>
+  <path d="M40 96l75 56 75-56" fill="none" stroke="#E6D1B5" stroke-width="3"/>
+  <!-- открытка выезжает -->
+  <g transform="rotate(-8 130 74)">
+    <rect x="72" y="30" width="130" height="84" rx="10" fill="#E6D1B5"/>
+    <rect x="72" y="30" width="130" height="60" rx="10" fill="#F5E9DD"/>
+    <!-- Эйфелева башня -->
+    <path d="M137 38l6 44h-12z" fill="#A67C58"/>
+    <path d="M131 82h12l6 8h-24z" fill="#A67C58"/>
+    <rect x="126" y="70" width="22" height="4" fill="#4A3B32"/>
+    <circle cx="176" cy="52" r="10" fill="#C7A98A"/>
+    <rect x="84" y="98" width="60" height="6" rx="3" fill="#A67C58"/>
+    <rect x="84" y="108" width="40" height="4" rx="2" fill="#C7A98A"/>
+  </g>
+  <!-- сердечки и блёстки -->
+  <path d="M232 60c6-8 18-4 16 6-2 8-16 16-16 16s-14-8-16-16c-2-10 10-14 16-6z" fill="#A67C58"/>
+  <path d="M266 116l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#C7A98A"/>
+  <path d="M310 74l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#A67C58"/>
+  <!-- телефон с карточкой -->
+  <rect x="238" y="128" width="94" height="88" rx="14" fill="#FFFFFF" stroke="#E6D1B5" stroke-width="3"/>
+  <rect x="250" y="142" width="70" height="34" rx="8" fill="#E6D1B5"/>
+  <rect x="258" y="152" width="36" height="6" rx="3" fill="#FFFFFF"/>
+  <rect x="258" y="162" width="52" height="5" rx="2.5" fill="#FFFFFF" opacity="0.8"/>
+  <rect x="250" y="186" width="70" height="16" rx="8" fill="#A67C58"/>
+</svg>
