@@ -62,3 +62,21 @@ tailwind.config.js      — фирменные цвета, шрифты, тен�
 
 Vercel / Netlify: сборка `npm run build`, выходная папка `dist`.
 Не забудьте указать домен в BotFather → Mini App → Web App URL.
+
+
+```
+## 📸 Скриншоты проекта
+
+### Главный экран трекера
+![Главный экран](lola-parle-tracker1.png)
+
+### Открытки Парижа
+![Открытки Парижа](lola-parle-tracker2.png)
+
+### Видео и подкасты
+![Видео и подкасты](lola-parle-tracker3.png)
+
+### Профиль ученика
+![Профиль ученика](lola-parle-tracker4.png)
+
+
