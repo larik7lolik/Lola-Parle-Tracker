@@ -64,7 +64,6 @@ Vercel / Netlify: сборка `npm run build`, выходная папка `dis
 Не забудьте указать домен в BotFather → Mini App → Web App URL.
 
 
-```
 ## 📸 Скриншоты проекта
 
 ### Главный экран трекера
